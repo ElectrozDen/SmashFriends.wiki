@@ -1,5 +1,5 @@
 # SmashFriends
-## Utilisez votre télèphone d'une autre façon
+## Utilisez votre téléphone d'une autre façon
 
 SmashFriends est une application mobile qui permet de jouer entre amis à des mini-jeux. La principale particularité est que le téléphone devient une manette à part entière.
 
