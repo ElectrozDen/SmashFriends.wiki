@@ -7,4 +7,4 @@ Pierre et Jean souhaitent jouer à un mini-jeu pour passer le temps. Pour cela, 
 # Bomb party
 
 ### Acteurs: Yvette, Janette, Francoise, Denise, Alexa (Le jeu nécessite un groupe d'au moins 2 personnes)
-Un groupe d'amies souhaite jouer au mini-jeu Bomb party sur l'application SmashFriends. Ils doivent éviter que la "bombe" explose dans leur main. Au début de la partie, un des téléphones des joueurs vibre pour indiquer que la bombe est dans ses mains, afin de s'en débarrasser, ils doivent faire un geste de lancer vers un autre joueur qui récupérera la bombe. Au bout de 30 secondes, la bombe explose et une personne est éliminée, le jeu continue alors avec les personnes restantes
+Un groupe d'amies souhaite jouer au mini-jeu Bomb party sur l'application SmashFriends. Elles doivent éviter que la "bombe" explose dans leur main. Au début de la partie, le téléphone d'un des joueuses vibre pour indiquer que la bombe est dans ses mains, afin de s'en débarrasser, elle doit faire un geste de lancer vers une autre joueuse qui récupérera la bombe. Au bout de 30 secondes, la bombe explose et une personne est éliminée, le jeu continue alors avec les personnes restantes
