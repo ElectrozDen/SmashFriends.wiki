@@ -18,3 +18,6 @@
 
 Expo permet d’avoir une solution d’émulation vraiment très rapide et qui permet également de partager rapidement celle-ci à d’autres personnes, il suffit d’installer l’application Expo sur son téléphone pour tester l'applications en temps réel. C’est un vrai plaisir d’utiliser ce mode d’émulation et le gain de temps est considérable.
 
+
+Expo sera utilisé pendant le développement et la phase de test auprès d'utilisateurs afin de gagner du temps mais il sera possible de déployer l'application React native sans Expo si nous souhaitons la mettre sur le Play store par exemple.
+
