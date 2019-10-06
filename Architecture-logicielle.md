@@ -24,3 +24,12 @@
 
 * **2.1**: C'est un processus situé dans un système externe. Il a pour d’entraîner l'algorithme DTW sur de nouvelles valeurs et de mettre à jour les tables.
 
+### Stockage
+
+* **Rooms** : Les différents salons avec les noms des joueurs se situant dedans.
+* **DTW tables**: Les différentes tables entraînés pour la reconnaissance de mouvement
+* **Statistiques**: Les statistiques obtenues dans les mini-jeux.
+
+## Diagramme de déploiement
+
+![](https://github.com/ElectrozDen/SmashFriends/blob/master/assets/deploiement.png)
