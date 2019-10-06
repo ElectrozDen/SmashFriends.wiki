@@ -21,3 +21,17 @@ Expo permet d’avoir une solution d’émulation vraiment très rapide et qui p
 
 Expo sera utilisé pendant le développement et la phase de test auprès d'utilisateurs afin de gagner du temps mais il sera possible de déployer l'application React native sans Expo si nous souhaitons la mettre sur le Play store par exemple.
 
+
+## Serveur
+
+### NodeJS
+
+Afin de permettre au joueur de jouer avec d'autres personnes, un serveur doit pouvoir transmettre les données à tous les joueurs. La phase d'apprentissage sera effectuée sur ordinateur pour des raisons de performance.
+
+* Utilise du js comme react native, le serveur et l'application pourrons échanger des objets js sans problème
+
+* Beaucoup de modules npm permettant d'accélérer le prototypage (le module socket.io notamment pour la partie multijoueur)
+
+## Stockage
+
+Nous n'avons pas besoin de base de données pour cette application. Seul un fichier issu de la phase de machine learning sera embarqué avec l'application.
