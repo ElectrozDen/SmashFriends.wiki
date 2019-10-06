@@ -16,5 +16,11 @@
 
 * **1.2**: Ce processus permet à un joueur de rejoindre un salon déjà créer. Il reçoit le nom du joueur et le rajoute dans un salon.
 
-* **1.3**: Il reçoit le type de jeu à lancer avec les différents noms de joueurs se trouvant dans le salon envoyé aussi.
+* **1.3**: Il reçoit le type de jeu à lancer et cherchera dans la base de données les différents noms de joueurs se trouvant dans le salon envoyé aussi. Il transmet le type de jeu et les noms au processus du jeu.
+
+* **1.4**: Ce processus fait jouer les joueurs. Durant la partie, il recevra plusieurs long flux de données (stream) des différents joueurs. Il reçoit constamment des joueurs les valeurs des capteurs accéléromètres et gyroscope qui déterminent le mouvement réalisé par le joueur. Il envoie ces valeurs au processus **1.5** pour vérifier si le mouvement est correctement exécute. Pendant la partie, il envoie des événements au joueurs (application mobile) pour indiquer l'état de la partie. Une fois le jeu terminé, il se charge d'envoie au joueurs et de stocker les différents statistiques, comme le gagnant, combien de mouvements correctes, etc.
+
+* **1.5**: Il reçoit de la part du jeu, un flux de valeurs x,y,z de accéléromètre et du gyroscope ainsi que le mouvement à reconnait. Il va alors récupérer les tables déjà entraînées associée au mouvement demandé et renvoyer si le mouvement est reconnu ou non.
+
+* **2.1**: C'est un processus situé dans un système externe. Il a pour d’entraîner l'algorithme DTW sur de nouvelles valeurs et de mettre à jour les tables.
 
