@@ -33,3 +33,7 @@
 ## Diagramme de déploiement
 
 ![](https://github.com/ElectrozDen/SmashFriends/blob/master/assets/deploiement.png)
+
+## Fonctionnement interne pour analyse du mouvement
+
+![](https://github.com/ElectrozDen/SmashFriends/blob/master/assets/movement_intern.png)
